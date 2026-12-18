@@ -1,0 +1,6 @@
+{
+  "name": "Smart Visitor Management System",
+  "description": "Smart Visitor Management System platform and complete business and technical proposal by Nayituriki Emmanuel, including QR pass registration, security and receptionist consoles, hardware access control, cybersecurity, startup financials, roadmap, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
